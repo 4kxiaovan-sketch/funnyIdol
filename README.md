@@ -65,3 +65,4 @@ docker run -p 8080:80 funny-idol   # 本地验证
 - **人物**：目前收录 ~13 人示例（含引爆型），填充到 100 人只需继续往 `FIGURES` 追加对象即可。字段：`id / name / emoji / source / role / punch / meme? / boom? / dimensions / like / unlike`。
 - **主题色**：与 `ori.md` 第十节一致，`history / honor / eggy / boom` 四套。
 ```
+# funnyIdol
